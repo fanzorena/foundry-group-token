@@ -1,0 +1,17 @@
+{
+  "id": "group-token",
+  "title": "Group Token",
+  "description": "Merges the characters' tokens into a single exploration token that uses the group's best light and vision, and splits it back into the original tokens.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "url": "https://github.com/fanzorena/foundry-group-token",
+  "manifest": "https://github.com/fanzorena/foundry-group-token/releases/latest/download/module.json",
+  "download": "https://github.com/fanzorena/foundry-group-token/releases/latest/download/module.zip",
+  "license": "LICENSE"
+}
