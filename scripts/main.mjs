@@ -46,7 +46,8 @@ Hooks.once("init", () => {
 
 Hooks.on("renderTokenHUD", (hud, html) => {
   if (!game.user.isGM) return;
-  const root = html[0] ?? html; // v12 passes jQuery, v13 an HTMLElement
+  // v12 passes jQuery; v13 passes a <form>, where html[0] would be its first field
+  const root = html instanceof HTMLElement ? html : html[0];
   const doc = hud.object.document;
   const isGroup = !!membersOf(doc);
   if (!isGroup && canvas.tokens.controlled.length < 2) return;

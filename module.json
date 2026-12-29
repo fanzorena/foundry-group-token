@@ -2,7 +2,7 @@
   "id": "group-token",
   "title": "Group Token",
   "description": "Merges the characters' tokens into a single exploration token that uses the group's best light and vision, and splits it back into the original tokens.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "minimum": "12",
     "verified": "13"
